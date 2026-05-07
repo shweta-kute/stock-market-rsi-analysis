@@ -1,14 +1,23 @@
-# Stock Market RSI Divergence Analysis
+# Stock Market RSI Analysis
 
-This project performs:
+## Overview
+This project performs stock market technical analysis using Python.
+
+## Features
 - Historical stock data extraction
-- All-time high analysis
+- All-Time High (ATH) detection
 - Weekly OHLC resampling
 - RSI calculation
-- Bullish and bearish RSI divergence detection
+- Bullish/Bearish RSI divergence detection
+- Swing high/low detection
 
-Technologies Used:
+## Technologies Used
 - Python
 - Pandas
 - NumPy
-- yFinance
+- yfinance
+
+## Run
+```bash
+pip install -r requirements.txt
+python stock_rsi_analysis.py
